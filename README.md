@@ -1,6 +1,6 @@
-I’m a data engineer working on production pipelines and platform reliability.
+I’m a data engineer focused on production data systems and data platform reliability.
 
-My background in biostatistics shapes how I approach data engineering: what evidence tells us the result is correct, and how we would know if it weren’t.
+My background spans biology, food science and engineering, epidemiology, biostatistics, information studies, and information technology. That background shapes the questions I ask about data systems: how do we know the results are correct, and how would we know if they weren’t?
 
 I also participate in open peer review through [pyOpenSci](https://www.pyopensci.org/).
 
